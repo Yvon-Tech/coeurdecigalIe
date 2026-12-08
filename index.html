@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cœur de Cigale — Artisan cirier en Provence</title>
+<meta name="description" content="Bougies parfumées et parfums d'ambiance fabriqués à la main en Provence.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="topline">Atelier artisanal en Provence <span>·</span> Bougies parfumées & parfums d’ambiance</div>
+<header class="header">
+  <button class="hamb" id="hamb" aria-label="Menu">☰</button>
+  <a class="logo" href="#"><span class="logo-flower">✳</span><span>Cœur de Cigale<small>ARTISAN CIRIER EN PROVENCE</small></span></a>
+  <nav id="nav"><a href="#bougies">Bougies parfumées</a><a href="#ambiance">Parfums d’ambiance</a><a href="#collections">Collections</a><a href="#atelier">Coeur de Cigale</a><a href="#conseils">Blog</a></nav>
+  <div class="actions"><button id="searchBtn" aria-label="Rechercher">⌕</button><button id="cartBtn">Panier <i id="count">0</i></button></div>
+</header>
+<div class="search" id="search"><input id="searchInput" placeholder="Rechercher une senteur…" type="search"><button id="closeSearch">×</button></div>
+<main>
+<section class="hero">
+ <div class="heroText"><p class="kicker">ARTISAN CIRIER EN PROVENCE</p><h1>Les sens<br>de la <em>Provence</em></h1><p>Bougies parfumées & parfums d’ambiance, fabriqués à Gréoux-les-Bains.</p><a class="btn" href="#bougies">Nos bougies parfumées <span>↘</span></a><div class="heroFoot">✳ Fabrication artisanale depuis 2014</div></div>
+ <div class="heroPic"><span>FAIT MAIN EN PROVENCE</span></div>
+</section>
+<div class="benefits"><span>✳ Fabrication artisanale & française</span><span>♧ Cire végétale d’olive</span><span>⌁ Fragrances élaborées à Grasse</span></div>
+<section class="section" id="bougies">
+ <div class="heading"><div><p class="kicker">BOUGIES PARFUMÉES & PARFUMS D’AMBIANCE</p><h2>Nos senteurs <em>du moment</em></h2></div><p>Découvrez nos créations parfumées fabriquées à la main dans notre atelier de Gréoux-les-Bains. Des senteurs de Provence, florales, fruitées ou gourmandes.</p></div>
+ <div class="filters" id="filters"><button class="selected" data-filter="Tout">Tout voir</button><button data-filter="Florale">Florale</button><button data-filter="Fruitée">Fruitée</button><button data-filter="Boisée">Boisée</button><button data-filter="Gourmande">Gourmande</button><button data-filter="Épicée">Épicée</button></div>
+ <div class="products" id="products"></div><p class="noresults" id="noresults" hidden>Aucun produit trouvé.</p>
+ <div class="center"><button class="outline" id="all">Voir toutes nos bougies parfumées ↗</button></div>
+</section>
+<section class="olive">
+ <div class="olivePhoto"></div><div class="oliveText"><p class="kicker">BOUGIES ARTISANALES</p><h2>À la cire<br><em>d’olive</em></h2><p>Une cire végétale innovante, obtenue à partir de la pulpe du fruit restant après l’extraction de l’huile. 100% végétale, vegan et non testée sur les animaux, elle diffuse avec intensité les fragrances de nos bougies artisanales.</p><a class="under" href="#bougies">Découvrir la collection ↗</a></div>
+</section>
+<section class="section collection" id="collections">
+ <div class="heading"><div><p class="kicker">COLLECTION EMBLÉMATIQUE</p><h2>Voyage en <em>Provence</em></h2></div><p>Une ambiance olfactive unique qui vous fait voyager au cœur des paysages méditerranéens.</p></div>
+ <div class="collectionGrid"><a class="tile tile1" href="#bougies"><span>COLLECTION</span><strong>Voyage en<br>Provence</strong><b>Découvrir ↗</b></a><a class="tile tile2" href="#bougies"><span>COLLECTION</span><strong>Les<br>Intemporelles</strong><b>Découvrir ↗</b></a><a class="tile tile3" href="#ambiance"><span>PARFUMS D’AMBIANCE</span><strong>Un parfum<br>pour la maison</strong><b>Découvrir ↗</b></a></div>
+</section>
+<section class="guide">
+ <div class="guideText"><p class="kicker">OFFRIR UNE BOUGIE PARFUMÉE</p><h2>Quelle fragrance <em>choisir ?</em></h2><p>Vous hésitez entre plusieurs parfums de bougie ? Nous vous aidons à trouver la fragrance idéale, selon l’occasion, la personnalité et les goûts de la personne à qui vous souhaitez faire plaisir.</p><a class="btn" href="#bougies">Trouver le parfum parfait ↗</a></div><div class="guidePic"></div>
+</section>
+<section class="story" id="atelier"><div class="storyPic"></div><div class="storyText"><p class="kicker">DEPUIS 2014</p><h2>Cœur de Cigale,<br><em>artisan cirier en Provence</em></h2><p>Depuis 2014, Cœur de Cigale fabrique à la main des bougies naturelles 100% végétales dans son atelier en Haute-Provence. Chaque ingrédient est sélectionné avec soin et transformé à la main dans notre atelier artisanal.</p><a class="under" href="#conseils">Découvrir notre atelier ↗</a></div></section>
+<section class="values"><div class="heading"><div><p class="kicker">LE SAVOIR-FAIRE</p><h2>Les bienfaits de nos <em>créations</em></h2></div></div><div class="valueGrid"><article><span>✧</span><h3>Émotions</h3><p>Une lumière douce et des parfums enveloppants pour créer une atmosphère relaxante.</p></article><article><span>♧</span><h3>Qualité de l’air</h3><p>Des cires végétales et des matières premières choisies avec soin.</p></article><article><span>⌁</span><h3>Création d’ambiance</h3><p>Des senteurs pour accompagner vos moments de détente, de fête ou de travail.</p></article><article><span>✳</span><h3>Partage de valeurs</h3><p>Artisanat, choix écologiques conscients et fabrication locale.</p></article></div></section>
+<section class="extras"><article><div class="extraPic extra1"></div><div><p class="kicker">LES PETITS PLUS</p><h3>Faites personnaliser votre bougie</h3><p>Des créations parfumées personnalisées pour vos événements et cadeaux.</p><a class="under" href="#contact">Je découvre ↗</a></div></article><article><div class="extraPic extra2"></div><div><p class="kicker">À L’ATELIER</p><h3>Fabriquez votre propre bougie parfumée</h3><p>Un atelier de fabrication pour découvrir les secrets du métier d’artisan cirier.</p><a class="under" href="#contact">Je m’inscris ↗</a></div></article></section>
+<section class="newsletter"><p class="kicker">UN VENT DE PROVENCE DANS VOTRE BOÎTE MAIL</p><h2>Les nouvelles de <em>l’atelier</em></h2><p>Inspirations, nouveautés et conseils pour profiter de vos bougies.</p><form id="newsletter"><input type="email" placeholder="Votre adresse e-mail" required><button>Je m’abonne ↗</button></form><small id="newsletterMsg">Formulaire de démonstration : aucune adresse n’est envoyée ni conservée.</small></section>
+<section class="section blog" id="conseils"><div class="heading"><div><p class="kicker">LES CONSEILS</p><h2>De notre artisan <em>cirier</em></h2></div><p>Conseils pratiques pour profiter pleinement de vos bougies végétales et parfums d’ambiance.</p></div><div class="blogGrid"><article><div class="blogPic b1"></div><p class="kicker">CONSEILS</p><h3>Comment profiter pleinement de sa bougie</h3><a class="under" href="#atelier">Lire plus ↗</a></article><article><div class="blogPic b2"></div><p class="kicker">INSPIRATION</p><h3>Parfumer son intérieur avec les senteurs de Provence</h3><a class="under" href="#atelier">Lire plus ↗</a></article><article><div class="blogPic b3"></div><p class="kicker">ART DE VIVRE</p><h3>Choisir une fragrance selon ses envies</h3><a class="under" href="#atelier">Lire plus ↗</a></article></div></section>
+</main>
+<footer id="contact"><div class="footerGrid"><div><a class="logo" href="#"><span class="logo-flower">✳</span><span>Cœur de Cigale<small>ARTISAN CIRIER EN PROVENCE</small></span></a><p>Bougies parfumées & parfums d’ambiance<br>Ingrédients naturels · Fait-main en France</p></div><div><h4>La marque</h4><a href="#atelier">Coeur de Cigale</a><a href="#atelier">Notre atelier</a><a href="#contact">Nous contacter</a></div><div><h4>Nos produits</h4><a href="#bougies">Bougies parfumées artisanales</a><a href="#ambiance">Parfums d’ambiance</a><a href="#collections">Collections emblématiques</a></div><div><h4>Contact</h4><p>124 Imp. de la Gamatte<br>04800 Gréoux-les-Bains<br>contact@coeurdecigale.com</p><p>Maquette statique non officielle.</p></div></div><div class="copyright">© Cœur de Cigale — reproduction statique de démonstration <span>Les sens de la Provence ✳</span></div></footer>
+<div class="shade" id="shade"></div><aside class="cart" id="cart"><div class="cartHead"><h2>Votre panier <small id="cartNum">(0)</small></h2><button id="cartClose">×</button></div><div id="cartLines"></div><div id="cartEmpty" class="cartEmpty"><span>✳</span><h3>Votre panier est vide</h3><p>Ajoutez une senteur pour commencer.</p></div><div id="cartFoot" class="cartFoot" hidden><div><span>Sous-total</span><strong id="total">0,00 €</strong></div><p>Panier de démonstration : aucune commande ni paiement.</p><button id="fakeCheckout">Continuer (démo)</button></div></aside>
+<div class="toast" id="toast"></div>
+
+<!-- Fenêtre de recrutement -->
+<div class="recruit-overlay" id="recruitPopup">
+  <div class="recruit-popup" role="dialog" aria-modal="true" aria-labelledby="recruitTitle">
+    <button class="recruit-close" id="closeRecruit" aria-label="Fermer">×</button>
+    <p class="recruit-label">OFFRE DE RECRUTEMENT</p>
+    <h2 id="recruitTitle">Nous recrutons des emballeurs !</h2>
+    <p class="recruit-intro">Vous recherchez une activité rémunérée à domicile ? Nous recherchons des personnes sérieuses pour nous accompagner dans la préparation et l’étiquetage de nos produits.</p>
+    <div class="recruit-buttons">
+      <button class="recruit-yes" id="interested">Je suis intéressé</button>
+      <button class="recruit-no" id="notInterested">Pas intéressé</button>
+    </div>
+    <small>Une opportunité professionnelle à découvrir.</small>
+  </div>
+</div>
+
+<!-- Page détaillée du recrutement -->
+<section class="recruit-page" id="recruitPage" aria-label="Recrutement d’emballeurs">
+  <header class="recruit-page-header">
+    <button class="recruit-back" id="backToShop">← Retour à la boutique</button>
+    <span>CŒUR DE CIGALE</span>
+  </header>
+  <div class="recruit-content">
+    <p class="recruit-label">REJOIGNEZ NOTRE ÉQUIPE</p>
+    <h1>Devenez emballeur à domicile</h1>
+    <p class="recruit-lead">Participez au développement de notre activité artisanale en nous accompagnant dans la préparation de nos produits.</p>
+    <div class="recruit-info">
+      <h2>Une activité à domicile</h2>
+      <p>Dans le cadre du développement de notre activité et de l’augmentation des commandes, nous recherchons des personnes sérieuses et motivées pour nous accompagner dans la préparation de nos produits.</p>
+      <p>La mission consiste notamment à réaliser l’étiquetage et l’emballage de nos produits à domicile, selon les consignes et les besoins de l’activité.</p>
+      <h2>Les missions proposées</h2>
+      <ul><li>Étiqueter les produits selon les indications fournies.</li><li>Participer à l’emballage et à la préparation des produits.</li><li>Veiller à la qualité et à la présentation des articles.</li><li>Respecter les consignes et les délais convenus.</li></ul>
+      <h2>Profil recherché</h2>
+      <p>Nous recherchons des personnes sérieuses, organisées, soigneuses et capables de respecter des consignes. Une expérience préalable n’est pas nécessairement indispensable.</p>
+      <h2>Rémunération et modalités</h2>
+      <p>Les modalités de collaboration, la rémunération, les conditions de travail et les éventuels frais seront précisés lors du premier échange.</p>
+      <div class="recruit-contact"><h2>Cette opportunité vous intéresse ?</h2><p>Contactez-nous par e-mail ou WhatsApp pour nous présenter votre intérêt et obtenir davantage d’informations.</p><div class="recruit-contact-buttons"><a class="recruit-email" href="mailto:coeurdecigalIe@gmail.com">Nous contacter par e-mail ↗</a><a class="recruit-whatsapp" href="https://wa.me/33644699207" target="_blank" rel="noopener noreferrer">Nous contacter par WhatsApp ↗</a></div></div>
+    </div>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body></html>
